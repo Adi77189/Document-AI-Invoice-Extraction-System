@@ -1,0 +1,11 @@
+opencv-python
+pillow
+numpy
+pytesseract
+pdf2image
+rapidfuzz
+torch
+torchvision
+ultralytics
+layoutparser
+
